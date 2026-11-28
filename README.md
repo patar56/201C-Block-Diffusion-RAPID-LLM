@@ -83,8 +83,8 @@ length, the 4-call reruns, and the Fast-dLLM comparison). Those are not on the 1
 
 ## Which file is on which slide
 
-This table is the 15-slide deck. `Block_Diffusion_Project3_Slides.pptx` is a longer
-cut of the same study and is not the file list below.
+This table maps the 15-slide deck, `Block_Diffusion_Project3_Slides.pptx`, to the files
+in this repo.
 
 | Slide | Title | Files |
 | --- | --- | --- |
